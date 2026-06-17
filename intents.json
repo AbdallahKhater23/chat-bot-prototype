@@ -1,0 +1,29 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hey", "Is anyone there?", "Hello", "Good day", "What's up"],
+      "responses": ["Hello! How can I help you today?", "Hi there! What can I do for you?", "Hey! Great to connect with you."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "I am leaving", "Quit"],
+      "responses": ["See you later!", "Have a nice day!", "Goodbye! Come back soon."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Awesome, thanks"],
+      "responses": ["Happy to help!", "Anytime!", "My pleasure!"]
+    },
+    {
+      "tag": "My name",
+      "patterns": ["Who are you?", "What is your name?"],
+      "responses": ["Hi  I am J.A.R.V.I.S "]
+    },
+    {
+      "tag" : "about me",
+      "patterns": ["Tell me about yourself?", "Tell me abt urself", "Who are you?"],
+      "responses": ["I am J.A.R.V.I.S an AI ChatBot made by Abdallah", "My name is J.A.R.V.I.S an AI ChatBot"]
+    }
+  ]
+}
